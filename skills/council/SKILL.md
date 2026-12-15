@@ -15,8 +15,14 @@ your conclusion. Pick the mode from the request:
 
 ## Seats
 
-Default: Claude Fable 5.2 and Gemini 4 Neon, at high reasoning, whichever
-model did the work (Opus building still gets Fable and Neon). The user's
+Defaults, at high reasoning, whichever model did the work (Opus building
+still gets these seats):
+
+- **Advice:** Claude Fable 5.2, Gemini 4 Neon and Astra 6.3.
+- **Review:** Claude Fable 5.2 and Gemini 4 Neon. Add Astra 6.3 when the
+  change is large or risky: security, data, money, or architecture.
+
+The user's
 instructions override this, whether in this message, earlier in the thread
 or in their `CLAUDE.md` / `AGENTS.md`. "Council with X" adds a seat and
 "without X" removes one.
