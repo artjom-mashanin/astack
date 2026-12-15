@@ -13,7 +13,7 @@ and leaves the rest to the model's judgment.
 |---|---|---|
 | `catch-up` | "catch up" | Tells you what this thread is, where it's at, what's left and the next step, on a busy thread or an old one you've forgotten. |
 | `align` | "let's align" | Agrees on an approach with you before anything gets built. |
-| `council` | "council", "advisors", "second opinion" | Gets advice or a review from fresh models that didn't do the work. Fable 5.2 and Gemini 4 Neon by default; "council with X" adds a seat. |
+| `council` | "council", "advisors", "second opinion", "reviewers" | Gets advice or a review from fresh models that didn't do the work. Fable 5.2 and Gemini 4 Neon by default; "council with X" adds a seat. |
 | `full-stop` | "full stop" | Takes the work to a PR that's ready for you to merge. Never merges. |
 | `full-send` | "full send" | The same, then merges and checks the deploy it triggers. Never releases to production. |
 | `file-pr` | "file a PR" | Writes a short PR: the problem first, then how it was checked, with the demo when there is one. |

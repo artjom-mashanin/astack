@@ -1,6 +1,6 @@
 ---
 name: council
-description: Get advice or a review from a panel of other models. Use when the user says "council", "advisors", "second opinion" or "review panel", "council with <model>" or "council without <model>", or when you are unsure about an approach and want independent views before recommending one.
+description: Get advice or a review from a panel of other models. Use when the user says "council", "advisors", "second opinion", "review panel", "reviewers", "have it reviewed" or "review it", "council with <model>" or "council without <model>", or when you are unsure about an approach and want independent views before recommending one.
 ---
 
 # Council
