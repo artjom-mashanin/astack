@@ -1,6 +1,6 @@
 ---
 name: catch-up
-description: Catch the user up on this thread. Use when the user says "catch up" or "catch me up", both when a lot happened since their last message and when the thread is old and they no longer remember it.
+description: Catch the user up on this thread, or take over another thread, PR or branch. Use when the user says "catch up" or "catch me up", both when a lot happened since their last message and when the thread is old and they no longer remember it, and when they say "take over".
 ---
 
 # Catch Up
@@ -51,6 +51,19 @@ On yes:
    its worktree only when clean and pushed. Leave anything shared or
    user-owned and mention it.
 3. In T3 Code, unwatch its PRs and settle the thread as the last step.
+
+## Taking over someone else's work
+
+When the user asks you to take over a PR, branch or another agent's thread,
+do the same checks on that work first. Read its review findings and the
+user's later corrections too. Treat the handoff as context, not proof, and
+don't defend the old implementation because it exists.
+
+Then finish the original goal, with `full-stop` unless the user says
+otherwise. Continue on your own branch unless told to work in place, and
+don't change someone else's PR without permission. Keep the original
+authors' credit: keep their commits and co-author lines, and name them and
+link their PR in yours.
 
 ## 3. The summary
 

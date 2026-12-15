@@ -11,7 +11,7 @@ and leaves the rest to the model's judgment.
 
 | Skill | Say | What it does |
 |---|---|---|
-| `catch-up` | "catch up" | Tells you what this thread is, where it's at, what's left and the next step, on a busy thread or an old one you've forgotten. |
+| `catch-up` | "catch up", "take over" | Tells you what this thread is, where it's at, what's left and the next step, on a busy thread or an old one you've forgotten. Also takes over another thread or PR. |
 | `align` | "let's align" | Agrees on an approach with you before anything gets built. |
 | `council` | "council", "advisors", "second opinion", "reviewers" | Gets advice or a review from fresh models that didn't do the work. Fable 5.2 and Gemini 4 Neon by default; "council with X" adds a seat. |
 | `full-stop` | "full stop" | Takes the work to a PR that's ready for you to merge. Never merges. |
@@ -19,11 +19,13 @@ and leaves the rest to the model's judgment.
 | `file-pr` | "file a PR" | Writes a short PR: the problem first, then how it was checked, with the demo when there is one. |
 | `babysit` | "babysit" | Watches a PR or MR through CI and review bots and fixes the real problems. |
 | `demo` | "demo" | Records videos and screenshots of the change working and attaches them. |
+| `overnight` | "overnight", "I'm going to sleep" | Agrees on a night's work with a result you can check in the morning, makes sure nothing will block it, runs it, and reports what got done. |
 
 How they connect:
 
 - `full-stop` uses `demo`, `council`, `file-pr` and `babysit`.
 - `full-send` uses `full-stop`.
+- `overnight` uses `align`, then `full-stop` or `full-send`, then `catch-up`.
 - `align` can call `council` for advice.
 
 GitHub and GitLab are both supported.
