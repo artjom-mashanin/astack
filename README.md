@@ -1,0 +1,70 @@
+# astack
+
+Agent skills for the things I do every day with coding agents. They work in
+Claude Code and Codex, and use [T3 Code](https://github.com/pingdotgg/t3code)
+features when they're available.
+
+Each skill is short on purpose. It covers the few things agents get wrong
+and leaves the rest to the model's judgment.
+
+## Skills
+
+| Skill | Say | What it does |
+|---|---|---|
+| `catch-up` | "catch up" | Tells you what this thread is, where it's at, what's left and the next step, on a busy thread or an old one you've forgotten. |
+| `align` | "let's align" | Agrees on an approach with you before anything gets built. |
+| `council` | "council", "advisors", "second opinion" | Gets advice or a review from models of other families. Fable 5.2 and Gemini 4 Neon by default; "council with X" adds a seat. |
+| `full-stop` | "full stop" | Takes the work to a PR that's ready for you to merge. Never merges. |
+| `full-send` | "full send" | The same, then merges and checks the deploy it triggers. Never releases to production. |
+| `file-pr` | "file a PR" | Writes a short PR: the problem first, then how it was checked, with the demo when there is one. |
+| `babysit` | "babysit" | Watches a PR or MR through CI and review bots and fixes the real problems. |
+| `demo` | "demo" | Records videos and screenshots of the change working and attaches them. |
+
+How they connect:
+
+- `full-stop` uses `demo`, `council`, `file-pr` and `babysit`.
+- `full-send` uses `full-stop`.
+- `align` can call `council` for advice.
+
+GitHub and GitLab are both supported.
+
+## Install
+
+```bash
+git clone https://github.com/artjom-mashanin/astack ~/Workspace/astack
+for dir in ~/.claude/skills ~/.codex/skills; do
+  mkdir -p "$dir"
+  for skill in ~/Workspace/astack/skills/*/; do
+    ln -sfn "$skill" "$dir/$(basename "$skill")"
+  done
+done
+```
+
+Links rather than copies mean a `git pull` updates every harness at once. If
+you run Claude Code with more than one config directory (`CLAUDE_CONFIG_DIR`),
+add each one's `skills` folder to the loop.
+
+## Make them yours
+
+Put personal settings in your `CLAUDE.md` or `AGENTS.md` rather than editing
+the skills, so you can pull updates without conflicts. One example is which
+models sit on your council.
+
+## Requirements
+
+- An authenticated `gh` for GitHub, or `glab` for GitLab.
+- `python3` for `babysit`'s `pr-wait` script.
+- `council` needs subagents on other providers' models. T3 Code does this
+  with `delegate_task`.
+
+## Credits
+
+`catch-up`, `full-stop`, `full-send`, `file-pr` and `babysit` started as
+adaptations of Theo Browne's [tstack](https://github.com/t3dotgg/tstack)
+(MIT), and `babysit/scripts/pr-wait` is copied from it unchanged. Some ideas
+come from poteto's [pstack](https://github.com/cursor/plugins/tree/main/pstack)
+(MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## License
+
+[MIT](LICENSE)
