@@ -28,12 +28,15 @@ quick `align` round, and start nothing until they say go:
   staging. If they don't say, stop at ready PRs, as `full-stop` does.
 - **Cost.** Estimate the API and cloud spend, and say if it could run away.
 
+Write what you agreed into the plan file (see `full-stop`) before you start,
+so the work survives a context compaction or a fresh thread.
+
 ## While they're away
 
 - **Don't ask; decide.** Where you'd normally ask the user, including in
   `full-stop` and `full-send`, pick the best option you can undo, note what
-  you chose and why in one line, and keep going. Put the notes where the
-  work lives (the plan or the PR), not only in the chat.
+  you chose and why in one line, and keep going. Put the notes in the plan's
+  log, not only in the chat.
 - **Still stop** for anything you can't undo or that reaches outside the
   work: releasing to production, deleting data, messaging people outside
   the work, or spending well past the estimate. Leave it ready, note it for

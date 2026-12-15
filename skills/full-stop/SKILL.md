@@ -24,19 +24,26 @@ completion" all mean this: ready for review, not merged.
    you're on it. If a PR or MR already exists for this work, use it. One PR
    per piece of work; plans and docs go in the same PR. Don't open a second
    one without asking.
-2. **Make the smallest change that does the job.**
-3. **Prove it works in the real app, not only in tests.**
+2. **Work from a plan for anything bigger than one sitting.** Keep a plan
+   file in the PR. Use the repo's plan format if it has one; otherwise a
+   short markdown file with the goal, what "done" looks like, the steps,
+   decisions made, and a progress log. Update it as you go: after each
+   step, after each decision, and before anything long-running. After a
+   context compaction, or when picking the work back up, re-read it before
+   doing anything else.
+3. **Make the smallest change that does the job.**
+4. **Prove it works in the real app, not only in tests.**
    - Run the focused tests for what changed. Don't run the whole suite
      locally unless the change is broad; CI runs the full gate.
    - Mind machine load: when other agents are running, keep heavy commands
      few and one at a time.
    - Validate it yourself instead of handing the user a list of things to try.
-4. **Demo it.** For any visible or behavior change, use `demo`.
-5. **Review.** For anything beyond a small change, run one `council` review
+5. **Demo it.** For any visible or behavior change, use `demo`.
+6. **Review.** For anything beyond a small change, run one `council` review
    on the final diff and handle the findings as that skill says.
-6. **File.** Open or update the PR or MR with `file-pr`, as ready, not draft.
-7. **Babysit.** Use `babysit` to get CI and review bots to green.
-8. **Check the gate yourself on the live forge.** All of these must hold:
+7. **File.** Open or update the PR or MR with `file-pr`, as ready, not draft.
+8. **Babysit.** Use `babysit` to get CI and review bots to green.
+9. **Check the gate yourself on the live forge.** All of these must hold:
    - The PR is open, up to date with its base, has no conflicts, isn't a
      draft, and auto-merge is off.
    - Every required job ran and passed on the head commit. List the jobs: a
@@ -44,7 +51,7 @@ completion" all mean this: ready for review, not merged.
      proof. A manual job that never started, or a failure that is allowed to
      fail, does not count as passed.
    - Review threads are resolved.
-9. **Clean up.**
+10. **Clean up.**
    - Stop the servers and processes you started, by PID.
    - Delete the build output you made.
    - Remove the worktree once it's clean and pushed, if nothing else uses it.

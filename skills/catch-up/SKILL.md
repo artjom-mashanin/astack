@@ -12,8 +12,9 @@ Assume they remember their last message and nothing after it.
 
 ## 1. Check the live state
 
-Fetch `origin` and check against the live forge (GitHub or GitLab) and the
-default branch, not against what this thread remembers:
+If the work has a plan file, read it first. Then fetch `origin` and check
+against the live forge (GitHub or GitLab) and the default branch, not
+against what this thread or the plan remembers:
 
 - Is the PR or MR open, merged or closed? What is the state of each CI job on
   its current head? List the jobs; a summary line is not proof.

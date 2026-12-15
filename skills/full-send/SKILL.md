@@ -10,7 +10,7 @@ when the user said "full send" for this task.
 
 ## Steps
 
-1. Follow `full-stop` steps 1 to 8 (it explains the steps, even though its
+1. Follow `full-stop` steps 1 to 9 (it explains the steps, even though its
    rule is never to merge).
 2. **Merge** once the gate passes, using the repo's normal method, never an
    admin override. With a merge queue or auto-merge, wait until the forge
