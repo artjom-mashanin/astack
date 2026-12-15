@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # Link astack's skills into the places agents read skills from.
 #
-#   ./install.sh                    ~/.claude plus every ~/.claude_* folder
-#   ./install.sh DIR [DIR ...]      only these Claude Code config folders
+#   ./install.sh                    ~/.claude, every ~/.claude_* folder, and
+#                                   Antigravity's ~/.gemini/config if present
+#   ./install.sh DIR [DIR ...]      only these config folders
 #
-# Each skill is linked into ~/.agents/skills, which Codex and other agents
-# read, and from there into each Claude Code config folder's skills/. They
+# Each skill is linked into ~/.agents/skills, which Codex, Antigravity and
+# other agents read, and from there into each config folder's skills/. They
 # are links, so edits to the repo take effect everywhere at once. Run it again
 # after adding or removing a skill; it is safe to run any number of times.
 # It never replaces a real folder, only its own links.
@@ -18,7 +19,7 @@ if [ "$#" -gt 0 ]; then
   dirs=("$@")
 else
   dirs=()
-  for d in "$HOME/.claude" "$HOME"/.claude_* ${CLAUDE_CONFIG_DIR:+"$CLAUDE_CONFIG_DIR"}; do
+  for d in "$HOME/.claude" "$HOME"/.claude_* ${CLAUDE_CONFIG_DIR:+"$CLAUDE_CONFIG_DIR"} "$HOME/.gemini/config"; do
     [ -d "$d" ] && dirs+=("$d")
   done
 fi
