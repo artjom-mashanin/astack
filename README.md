@@ -55,7 +55,7 @@ The skills are links into that folder, so they're current right away. Run
 installer, then `npx skills update` later:
 
 ```bash
-npx skills add artjom-mashanin/astack -g --all
+npx skills add artjom-mashanin/astack -g -y
 ```
 
 ## Make them yours
