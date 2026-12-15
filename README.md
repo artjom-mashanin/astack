@@ -9,17 +9,17 @@ and leaves the rest to the model's judgment.
 
 ## Skills
 
-| Skill | Say | What it does |
-|---|---|---|
-| `catch-up` | "catch up", "take over" | Tells you what this thread is, where it's at, what's left and the next step, on a busy thread or an old one you've forgotten. Also takes over another thread or PR. |
-| `align` | "let's align" | Agrees on an approach with you before anything gets built. |
-| `council` | "council", "advisors", "second opinion", "reviewers" | Gets advice or a review from fresh models that didn't do the work. Fable 5.2 and Gemini 4 Neon by default; "council with X" adds a seat. |
-| `full-stop` | "full stop" | Takes the work to a PR that's ready for you to merge. Never merges. |
-| `full-send` | "full send" | The same, then merges and checks the deploy it triggers. Never releases to production. |
-| `file-pr` | "file a PR" | Writes a short PR: the problem first, then how it was checked, with the demo when there is one. |
-| `babysit` | "babysit" | Watches a PR or MR through CI and review bots and fixes the real problems. |
-| `demo` | "demo" | Records videos and screenshots of the change working and attaches them. |
-| `autopilot` | "autopilot", "work without me", "overnight", "full stop on autopilot" | Keeps working while you're away: decides instead of asking, notes every call it made, and reports when you're back. If the work isn't agreed yet, agrees it with you first. |
+| Skill | Say | What it does | When to use it |
+|---|---|---|---|
+| `catch-up` | "catch up", "take over" | Tells you what the thread is, where it's at, what's left, what's waiting on you and the next step. Checks the live PR and CI, not the agent's memory. | You come back to a busy thread, or an old one you've forgotten. Or you want an agent to pick up another thread or PR. |
+| `align` | "let's align" | Agrees on the approach with you before anything is built: a recommendation, a few plain questions, nothing starts without your go. | Before any work whose approach isn't settled. |
+| `council` | "council", "second opinion", "reviewers" | Asks fresh models that didn't do the work for advice on a plan, or a review of a finished change. Fable 5.2 and Gemini 4 Neon by default; "council with X" adds one. | You're unsure about an approach, or want a change reviewed before it merges. |
+| `full-stop` | "full stop" | Builds it, proves it in the real app, demos, reviews, opens the PR and gets CI green. Never merges. | You want a PR that's ready for you to merge. |
+| `full-send` | "full send" | Everything in `full-stop`, then merges and checks the deploy. Never releases to production. | Small, safe changes you trust to land without you. |
+| `autopilot` | "autopilot", "work without me", "overnight" | Keeps working while you're away: decides instead of asking, notes every call it made, and reports when you're back. Stops only for things it can't undo. | You're going to sleep or away, or just don't want to be interrupted. Combine it: "full stop on autopilot". |
+| `file-pr` | "file a PR" | Writes a short PR: the problem first, then how it was checked, with the demo when there is one. | Opening or updating a PR yourself. `full-stop` uses it. |
+| `babysit` | "babysit" | Watches a PR through CI and review bots and fixes the real problems. | A PR is open and you want it taken to green. |
+| `demo` | "demo" | Records a short, smooth video and screenshots of the change working in the real app. | You want proof a change works, for you or for the PR. |
 
 How they connect:
 
