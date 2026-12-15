@@ -43,8 +43,9 @@ git clone https://github.com/artjom-mashanin/astack ~/.astack
 ~/.astack/install.sh
 ```
 
-This covers Claude Code and Codex. `install.sh` links each skill into
-`~/.agents/skills`, which Codex reads, and from there into `~/.claude/skills`.
+This covers Claude Code, Codex and Antigravity CLI. `install.sh` links each
+skill into `~/.agents/skills`, which Codex and Antigravity read, and from
+there into `~/.claude/skills`.
 It also links into every `~/.claude_*` folder if you have more than one
 Claude Code config, or only into the folders you pass:
 `~/.astack/install.sh ~/.claude ~/.claude_work`.
@@ -53,7 +54,7 @@ Claude Code config, or only into the folders you pass:
 The skills are links into that folder, so they're current right away. Run
 `install.sh` again only after a skill is added or removed.
 
-**Other agents** (Cursor, Antigravity CLI and more): use the open `skills`
+**Other agents** (Cursor and more): use the open `skills`
 installer, then `npx skills update` later:
 
 ```bash
