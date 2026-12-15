@@ -19,13 +19,13 @@ and leaves the rest to the model's judgment.
 | `file-pr` | "file a PR" | Writes a short PR: the problem first, then how it was checked, with the demo when there is one. |
 | `babysit` | "babysit" | Watches a PR or MR through CI and review bots and fixes the real problems. |
 | `demo` | "demo" | Records videos and screenshots of the change working and attaches them. |
-| `overnight` | "overnight", "I'm going to sleep" | Agrees on a night's work with a result you can check in the morning, makes sure nothing will block it, runs it, and reports what got done. |
+| `autopilot` | "autopilot", "work without me", "overnight", "full stop on autopilot" | Keeps working while you're away: decides instead of asking, notes every call it made, and reports when you're back. If the work isn't agreed yet, agrees it with you first. |
 
 How they connect:
 
 - `full-stop` uses `demo`, `council`, `file-pr` and `babysit`.
 - `full-send` uses `full-stop`.
-- `overnight` uses `align`, then `full-stop` or `full-send`, then `catch-up`.
+- `autopilot` uses `align` if needed, then `full-stop` or `full-send` without stopping to ask, then `catch-up`.
 - `align` can call `council` for advice.
 
 GitHub and GitLab are both supported.

@@ -33,4 +33,5 @@ when the user said "full send" for this task.
 
 ## When blocked
 
-Same as `full-stop`: stop watching and ask, recommendation first.
+Same as `full-stop`: stop watching and ask, recommendation first. On
+`autopilot`, decide instead, as that skill says.

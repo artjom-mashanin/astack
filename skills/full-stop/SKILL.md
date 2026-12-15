@@ -71,4 +71,5 @@ of these cases:
 - the next step is out of scope, such as production or deleting data.
 
 The question tool is fine here. Decide everything else yourself and list
-those calls in the handoff.
+those calls in the handoff. On `autopilot`, don't ask: decide as that skill
+says.
