@@ -45,7 +45,9 @@ git clone https://github.com/artjom-mashanin/astack ~/.astack
 
 This covers Claude Code, Codex and Antigravity CLI. `install.sh` links each
 skill into `~/.agents/skills`, which Codex and Antigravity read, and from
-there into `~/.claude/skills`.
+there into `~/.claude/skills`. For Antigravity it also adds
+`~/.gemini/config/skills.json` pointing at that folder, which Antigravity
+needs when it runs inside T3 Code.
 It also links into every `~/.claude_*` folder if you have more than one
 Claude Code config, or only into the folders you pass:
 `~/.astack/install.sh ~/.claude ~/.claude_work`.

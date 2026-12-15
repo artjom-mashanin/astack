@@ -63,3 +63,17 @@ for dir in "${dirs[@]}"; do
   echo "linked ${#names[@]} skills into $dir/skills"
 done
 echo "linked ${#names[@]} skills into $hub"
+
+# Antigravity reads ~/.agents/skills on its own, but not when it runs with
+# its own config folder (as T3 Code runs it), and it won't read skills through
+# links in ~/.gemini. A skills.json entry pointing at the hub covers both.
+if [ -d "$HOME/.gemini" ]; then
+  f="$HOME/.gemini/config/skills.json"
+  if [ ! -e "$f" ]; then
+    mkdir -p "$(dirname "$f")"
+    printf '{\n  "entries": [{ "path": "%s" }]\n}\n' "$hub" > "$f"
+    echo "pointed Antigravity at $hub in $f"
+  elif ! grep -q "\"$hub\"" "$f"; then
+    echo "note: for Antigravity, add { \"path\": \"$hub\" } to the entries in $f" >&2
+  fi
+fi
