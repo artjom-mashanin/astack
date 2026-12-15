@@ -45,6 +45,10 @@ quick `align` round, and start nothing until they say go:
 - **Watch your own runs.** Check that long jobs and subagents are alive and
   making progress; restart or replace one that died or stalled. Clean up
   disk and worktrees as you go.
+- **If you split the work across subagents,** split it by feature or area,
+  one worktree each, so they never edit the same files. Keep a short list of
+  what each one is doing and why, so you can say at any time what each one
+  is for.
 - **At a real dead end,** stop that piece and write down why. Don't quietly
   redefine the goal to call it done.
 
