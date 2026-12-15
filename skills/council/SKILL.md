@@ -5,8 +5,8 @@ description: Get advice or a review from a panel of other models. Use when the u
 
 # Council
 
-Independent views from models of different families. Pick the mode from the
-request:
+Independent views from fresh models that didn't do the work and haven't seen
+your conclusion. Pick the mode from the request:
 
 - **Advice:** on a question, problem or plan, before building or when a call
   is unclear. You get options back and give your own recommendation.
@@ -15,7 +15,8 @@ request:
 
 ## Seats
 
-Default: Claude Fable 5.2 and Gemini 4 Neon, at high reasoning. The user's
+Default: Claude Fable 5.2 and Gemini 4 Neon, at high reasoning, whichever
+model did the work (Opus building still gets Fable and Neon). The user's
 instructions override this, whether in this message, earlier in the thread
 or in their `CLAUDE.md` / `AGENTS.md`. "Council with X" adds a seat and
 "without X" removes one.
