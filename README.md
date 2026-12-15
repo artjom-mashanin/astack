@@ -31,18 +31,17 @@ GitHub and GitLab are both supported.
 ## Install
 
 ```bash
-git clone https://github.com/artjom-mashanin/astack ~/Workspace/astack
-for dir in ~/.claude/skills ~/.codex/skills; do
-  mkdir -p "$dir"
-  for skill in ~/Workspace/astack/skills/*/; do
-    ln -sfn "$skill" "$dir/$(basename "$skill")"
-  done
-done
+git clone https://github.com/artjom-mashanin/astack
+cd astack && ./install.sh
 ```
 
-Links rather than copies mean a `git pull` updates every harness at once. If
-you run Claude Code with more than one config directory (`CLAUDE_CONFIG_DIR`),
-add each one's `skills` folder to the loop.
+`install.sh` links each skill into `~/.agents/skills`, which Codex reads, and
+from there into `~/.claude/skills`. If you have more than one Claude Code
+config folder, it links into every `~/.claude_*` folder too, or into only the
+ones you pass: `./install.sh ~/.claude ~/.claude_work`.
+
+Because they're links, `git pull` updates the skills everywhere. Run
+`./install.sh` again only after a skill is added or removed.
 
 ## Make them yours
 
