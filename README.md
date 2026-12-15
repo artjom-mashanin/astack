@@ -30,18 +30,33 @@ GitHub and GitLab are both supported.
 
 ## Install
 
+The easiest way: ask your agent.
+
+> Install the skills from https://github.com/artjom-mashanin/astack
+
+Or run it yourself:
+
 ```bash
-git clone https://github.com/artjom-mashanin/astack
-cd astack && ./install.sh
+git clone https://github.com/artjom-mashanin/astack ~/.astack
+~/.astack/install.sh
 ```
 
-`install.sh` links each skill into `~/.agents/skills`, which Codex reads, and
-from there into `~/.claude/skills`. If you have more than one Claude Code
-config folder, it links into every `~/.claude_*` folder too, or into only the
-ones you pass: `./install.sh ~/.claude ~/.claude_work`.
+This covers Claude Code and Codex. `install.sh` links each skill into
+`~/.agents/skills`, which Codex reads, and from there into `~/.claude/skills`.
+It also links into every `~/.claude_*` folder if you have more than one
+Claude Code config, or only into the folders you pass:
+`~/.astack/install.sh ~/.claude ~/.claude_work`.
 
-Because they're links, `git pull` updates the skills everywhere. Run
-`./install.sh` again only after a skill is added or removed.
+**Update:** ask your agent to "update astack", or run `git -C ~/.astack pull`.
+The skills are links into that folder, so they're current right away. Run
+`install.sh` again only after a skill is added or removed.
+
+**Other agents** (Cursor, Antigravity CLI and more): use the open `skills`
+installer, then `npx skills update` later:
+
+```bash
+npx skills add artjom-mashanin/astack -g --all
+```
 
 ## Make them yours
 
