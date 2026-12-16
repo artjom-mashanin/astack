@@ -27,7 +27,11 @@ you. These are the parts agents get wrong:
    `council` first.
 5. **Few questions, each with your recommended answer**, so "agree" is a full
    reply. Make the low-stakes calls yourself and list them. Ask in plain
-   text, numbered, so the user can answer by number.
+   text, numbered, so the user can answer by number. When many points need
+   the user at once, give each one a line with your recommendation, and tell
+   the user that any point they don't mention keeps your recommendation.
+   Keep it to about ten; more means you're asking about calls you should
+   make yourself.
 6. **Handle every answer.** Firm: record it. Tentative ("I guess"): go with
    it and mark it tentative. "Not sure" or "what do you think": decide and
    say why. "What is that?": explain and ask again. Answer every point in the
