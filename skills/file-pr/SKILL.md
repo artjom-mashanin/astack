@@ -1,6 +1,6 @@
 ---
 name: file-pr
-description: File or update a concise pull request or merge request. Use when the user asks to file, open or create a PR or MR, and when full-stop or full-send reach that step.
+description: File or update a concise pull request or merge request. Use when the user asks to file, open or create a PR or MR, and when full-hold or full-send reach that step.
 ---
 
 # File PR

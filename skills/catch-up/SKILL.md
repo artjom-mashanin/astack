@@ -60,7 +60,7 @@ do the same checks on that work first. Read its review findings and the
 user's later corrections too. Treat the handoff as context, not proof, and
 don't defend the old implementation because it exists.
 
-Then finish the original goal, with `full-stop` unless the user says
+Then finish the original goal, with `full-hold` unless the user says
 otherwise. Continue on your own branch unless told to work in place, and
 don't change someone else's PR without permission. Keep the original
 authors' credit: keep their commits and co-author lines, and name them and

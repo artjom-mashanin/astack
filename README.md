@@ -14,18 +14,18 @@ and leaves the rest to the model's judgment.
 | `catch-up` | "catch up", "take over" | Tells you what the thread is, where it's at, what's left, what's waiting on you and the next step. Reads the plan, then checks the live PR and CI, not the agent's memory. | You come back to a busy thread, or an old one you've forgotten. Or you want an agent to pick up another thread or PR. |
 | `align` | "let's align" | Agrees on the approach with you before anything is built: a recommendation, a few plain questions, nothing starts without your go. | Before any work whose approach isn't settled. |
 | `council` | "council", "second opinion", "reviewers" | Asks fresh models that didn't do the work for advice on a plan, or a review of a finished change. Fable 5.2, Gemini 4 Neon and GPT 6.3 Astra by default, minus whichever one did the work. "council with X" adds one. | You're unsure about an approach, or want a change reviewed before it merges. |
-| `full-stop` | "full stop" | Builds it, proves it in the real app, demos, reviews, opens the PR and gets CI green. Never merges. Longer work runs from a plan file in the PR, so it survives context compactions. | You want a PR that's ready for you to merge. |
-| `full-send` | "full send" | Everything in `full-stop`, then merges and checks the deploy. Never releases to production. | Small, safe changes you trust to land without you. |
-| `autopilot` | "autopilot", "work without me", "overnight" | Keeps working while you're away: decides instead of asking, logs every call it made in the plan, and reports when you're back. Stops only for things it can't undo. | You're going to sleep or away, or just don't want to be interrupted. Combine it: "full stop on autopilot". |
-| `file-pr` | "file a PR" | Writes a short PR: the problem first, then how it was checked, with the demo when there is one. | Opening or updating a PR yourself. `full-stop` uses it. |
+| `full-hold` | "full hold" | Builds it, proves it in the real app, demos, reviews, opens the PR and gets CI green. Never merges. Longer work runs from a plan file in the PR, so it survives context compactions. | You want a PR that's ready for you to merge. |
+| `full-send` | "full send" | Everything in `full-hold`, then merges and checks the deploy. Never releases to production. | Small, safe changes you trust to land without you. |
+| `autopilot` | "autopilot", "work without me", "overnight" | Keeps working while you're away: decides instead of asking, logs every call it made in the plan, and reports when you're back. Stops only for things it can't undo. | You're going to sleep or away, or just don't want to be interrupted. Combine it: "full hold on autopilot". |
+| `file-pr` | "file a PR" | Writes a short PR: the problem first, then how it was checked, with the demo when there is one. | Opening or updating a PR yourself. `full-hold` uses it. |
 | `babysit` | "babysit" | Watches a PR through CI and review bots and fixes the real problems. | A PR is open and you want it taken to green. |
 | `demo` | "demo" | Records a short, smooth video and screenshots of the change working in the real app. | You want proof a change works, for you or for the PR. |
 
 How they connect:
 
-- `full-stop` uses `demo`, `council`, `file-pr` and `babysit`.
-- `full-send` uses `full-stop`.
-- `autopilot` uses `align` if needed, then `full-stop` or `full-send` without stopping to ask, then `catch-up`.
+- `full-hold` uses `demo`, `council`, `file-pr` and `babysit`.
+- `full-send` uses `full-hold`.
+- `autopilot` uses `align` if needed, then `full-hold` or `full-send` without stopping to ask, then `catch-up`.
 - `align` can call `council` for advice.
 
 GitHub and GitLab are both supported.
@@ -78,8 +78,8 @@ models sit on your council.
 
 ## Credits
 
-`catch-up`, `full-stop`, `full-send`, `file-pr` and `babysit` started as
-adaptations of Theo Browne's [tstack](https://github.com/t3dotgg/tstack)
+`catch-up`, `full-hold` (tstack's `full-stop`), `full-send`, `file-pr` and
+`babysit` started as adaptations of Theo Browne's [tstack](https://github.com/t3dotgg/tstack)
 (MIT), and `babysit/scripts/pr-wait` is copied from it unchanged. Some ideas
 come from poteto's [pstack](https://github.com/cursor/plugins/tree/main/pstack)
 (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

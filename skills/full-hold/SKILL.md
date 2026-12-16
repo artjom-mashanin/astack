@@ -1,9 +1,9 @@
 ---
-name: full-stop
-description: Take the task end to end to a PR or MR that is ready for the user to merge, and never merge it. Use when the user says "full stop", even as a closing "Full stop." that reads like emphasis.
+name: full-hold
+description: Take the task end to end to a PR or MR that is ready for the user to merge, and never merge it. Use when the user says "full hold", or "full stop" (even as a closing "Full stop." that reads like emphasis).
 ---
 
-# Full Stop
+# Full Hold
 
 Finish the task and hand over a PR or MR that is ready to merge. Never merge
 and never release. "Finish", "proceed", "fully implement" and "drive to

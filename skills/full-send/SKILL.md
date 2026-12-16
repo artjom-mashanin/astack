@@ -5,12 +5,12 @@ description: Take the task end to end to a merged PR or MR with nobody watching.
 
 # Full Send
 
-The same as `full-stop` up to the gate, then merge. Only take this autonomy
+The same as `full-hold` up to the gate, then merge. Only take this autonomy
 when the user said "full send" for this task.
 
 ## Steps
 
-1. Follow `full-stop` steps 1 to 9 (it explains the steps, even though its
+1. Follow `full-hold` steps 1 to 9 (it explains the steps, even though its
    rule is never to merge).
 2. **Merge** once the gate passes, using the repo's normal method, never an
    admin override. With a merge queue or auto-merge, wait until the forge
@@ -33,5 +33,5 @@ when the user said "full send" for this task.
 
 ## When blocked
 
-Same as `full-stop`: stop watching and ask, recommendation first. On
+Same as `full-hold`: stop watching and ask, recommendation first. On
 `autopilot`, decide instead, as that skill says.

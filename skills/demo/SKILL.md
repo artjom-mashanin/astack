@@ -1,6 +1,6 @@
 ---
 name: demo
-description: Record short videos and screenshots of a change working in the real app, as evidence for the user or a PR. Use when the user says "demo" or asks for evidence, a recording, a walkthrough or screenshots, and for any visible or behavior change under full-stop or full-send.
+description: Record short videos and screenshots of a change working in the real app, as evidence for the user or a PR. Use when the user says "demo" or asks for evidence, a recording, a walkthrough or screenshots, and for any visible or behavior change under full-hold or full-send.
 ---
 
 # Demo

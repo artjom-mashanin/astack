@@ -1,6 +1,6 @@
 ---
 name: autopilot
-description: Work without the user for a while, deciding instead of asking, and report when they're back. Use when the user says "autopilot", "drive this autonomously", "work without me", "don't wait for me", "overnight" or "I'm going to sleep", or combines it with another skill ("full stop on autopilot"). Also use when they come back asking what happened while they were away.
+description: Work without the user for a while, deciding instead of asking, and report when they're back. Use when the user says "autopilot", "drive this autonomously", "work without me", "don't wait for me", "overnight" or "I'm going to sleep", or combines it with another skill ("full hold on autopilot"). Also use when they come back asking what happened while they were away.
 ---
 
 # Autopilot
@@ -25,16 +25,16 @@ quick `align` round, and start nothing until they say go:
   to open questions. Test each one before they leave, such as a real call
   through the route you'll use, so the run isn't lost at the first step.
 - **What you may do.** Ask once whether you may merge, and deploy to dev or
-  staging. If they don't say, stop at ready PRs, as `full-stop` does.
+  staging. If they don't say, stop at ready PRs, as `full-hold` does.
 - **Cost.** Estimate the API and cloud spend, and say if it could run away.
 
-Write what you agreed into the plan file (see `full-stop`) before you start,
+Write what you agreed into the plan file (see `full-hold`) before you start,
 so the work survives a context compaction or a fresh thread.
 
 ## While they're away
 
 - **Don't ask; decide.** Where you'd normally ask the user, including in
-  `full-stop` and `full-send`, pick the best option you can undo, note what
+  `full-hold` and `full-send`, pick the best option you can undo, note what
   you chose and why in one line, and keep going. Put the notes in the plan's
   log, not only in the chat.
 - **Still stop** for anything you can't undo or that reaches outside the
@@ -43,7 +43,7 @@ so the work survives a context compaction or a fresh thread.
   the user, and work on something else.
 - **Don't stall.** Work toward the agreed result, not the first milestone.
   When one piece is blocked, move to the next and come back to it.
-- **Finish each piece** with `full-stop`, or `full-send` if merging was
+- **Finish each piece** with `full-hold`, or `full-send` if merging was
   allowed.
 - **Watch your own runs.** Check that long jobs and subagents are alive and
   making progress; restart or replace one that died or stalled. Clean up
